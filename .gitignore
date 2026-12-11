@@ -1,0 +1,17 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Logs & Temp
+*.log
+*.err
+*.tmp
+*.bak
+*.blend1
+*.blend2
+__pycache__/
+*.pyc
+.env

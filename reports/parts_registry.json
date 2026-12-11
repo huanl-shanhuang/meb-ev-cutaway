@@ -1,0 +1,1784 @@
+[
+  {
+    "id": "BatteryPack_电池包",
+    "name_cn": "电池包",
+    "name_en": "BatteryPack",
+    "system": "BatterySystem_电池系统",
+    "description": "地板一体式动力电池包外壳(开口托盘), 尺寸按俯视图比例",
+    "explode_direction": "-Z",
+    "explode_offset": [
+      0.0,
+      0.0,
+      -0.55
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "BatteryPlate_电池底板",
+    "name_cn": "电池底板",
+    "name_en": "BatteryPlate",
+    "system": "BatterySystem_电池系统",
+    "description": "电池包底部护板",
+    "explode_direction": "-Z",
+    "explode_offset": [
+      0.0,
+      0.0,
+      -0.72
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "BodyShell_L_白车身左半",
+    "name_cn": "白车身左半",
+    "name_en": "BodyShell_L",
+    "system": "Body_车身系统",
+    "description": "白车身左侧框架: 门槛/A柱/B柱/C柱/车顶纵梁(半剖侧, 高透明)",
+    "explode_direction": "+Y +Z",
+    "explode_offset": [
+      0.0,
+      0.35,
+      0.55
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "BodyShell_R_白车身右半",
+    "name_cn": "白车身右半",
+    "name_en": "BodyShell_R",
+    "system": "Body_车身系统",
+    "description": "白车身右侧框架: 门槛/A柱/B柱/C柱/车顶纵梁",
+    "explode_direction": "-Y +Z",
+    "explode_offset": [
+      0.0,
+      -0.35,
+      0.55
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "BrakeCaliper_FL_左前制动卡钳",
+    "name_cn": "左前制动卡钳",
+    "name_en": "BrakeCaliper_FL",
+    "system": "FrontAxle_前轴系统",
+    "description": "制动卡钳, 固定在转向节上不随轮旋转",
+    "explode_direction": "+Y +Z",
+    "explode_offset": [
+      0.0,
+      0.22,
+      0.12
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "BrakeCaliper_FR_右前制动卡钳",
+    "name_cn": "右前制动卡钳",
+    "name_en": "BrakeCaliper_FR",
+    "system": "FrontAxle_前轴系统",
+    "description": "制动卡钳, 固定在转向节上不随轮旋转",
+    "explode_direction": "-Y +Z",
+    "explode_offset": [
+      0.0,
+      -0.22,
+      0.12
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "BrakeCaliper_RL_左后制动卡钳",
+    "name_cn": "左后制动卡钳",
+    "name_en": "BrakeCaliper_RL",
+    "system": "RearAxle_后轴系统",
+    "description": "后制动卡钳, 固定在转向节上",
+    "explode_direction": "+Y +Z",
+    "explode_offset": [
+      0.0,
+      0.22,
+      0.12
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "BrakeCaliper_RR_右后制动卡钳",
+    "name_cn": "右后制动卡钳",
+    "name_en": "BrakeCaliper_RR",
+    "system": "RearAxle_后轴系统",
+    "description": "后制动卡钳, 固定在转向节上",
+    "explode_direction": "-Y +Z",
+    "explode_offset": [
+      0.0,
+      -0.22,
+      0.12
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "BrakeDisc_FL_左前制动盘",
+    "name_cn": "左前制动盘",
+    "name_en": "BrakeDisc_FL",
+    "system": "FrontAxle_前轴系统",
+    "description": "制动盘, 原点在轮心, 随车轮旋转",
+    "explode_direction": "+Y",
+    "explode_offset": [
+      0.0,
+      0.22,
+      0.0
+    ],
+    "motion_type": "rotate",
+    "motion_axis": "Y",
+    "max_value": "360 deg",
+    "animation_clip": "wheel_rotate",
+    "schematic": false
+  },
+  {
+    "id": "BrakeDisc_FR_右前制动盘",
+    "name_cn": "右前制动盘",
+    "name_en": "BrakeDisc_FR",
+    "system": "FrontAxle_前轴系统",
+    "description": "制动盘, 原点在轮心, 随车轮旋转",
+    "explode_direction": "-Y",
+    "explode_offset": [
+      0.0,
+      -0.22,
+      0.0
+    ],
+    "motion_type": "rotate",
+    "motion_axis": "Y",
+    "max_value": "360 deg",
+    "animation_clip": "wheel_rotate",
+    "schematic": false
+  },
+  {
+    "id": "BrakeDisc_RL_左后制动盘",
+    "name_cn": "左后制动盘",
+    "name_en": "BrakeDisc_RL",
+    "system": "RearAxle_后轴系统",
+    "description": "后制动盘, 原点在轮心, 随车轮旋转",
+    "explode_direction": "+Y",
+    "explode_offset": [
+      0.0,
+      0.22,
+      0.0
+    ],
+    "motion_type": "rotate",
+    "motion_axis": "Y",
+    "max_value": "360 deg",
+    "animation_clip": "wheel_rotate",
+    "schematic": false
+  },
+  {
+    "id": "BrakeDisc_RR_右后制动盘",
+    "name_cn": "右后制动盘",
+    "name_en": "BrakeDisc_RR",
+    "system": "RearAxle_后轴系统",
+    "description": "后制动盘, 原点在轮心, 随车轮旋转",
+    "explode_direction": "-Y",
+    "explode_offset": [
+      0.0,
+      -0.22,
+      0.0
+    ],
+    "motion_type": "rotate",
+    "motion_axis": "Y",
+    "max_value": "360 deg",
+    "animation_clip": "wheel_rotate",
+    "schematic": false
+  },
+  {
+    "id": "Bumper_Front_前保险杠",
+    "name_cn": "前保险杠",
+    "name_en": "Bumper_Front",
+    "system": "Body_车身系统",
+    "description": "前保险杠总成(含前脸)",
+    "explode_direction": "+X",
+    "explode_offset": [
+      0.7,
+      0.0,
+      0.0
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "Bumper_Rear_后保险杠",
+    "name_cn": "后保险杠",
+    "name_en": "Bumper_Rear",
+    "system": "Body_车身系统",
+    "description": "后保险杠总成",
+    "explode_direction": "-X",
+    "explode_offset": [
+      -0.7,
+      0.0,
+      0.0
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "CenterConsole_中控",
+    "name_cn": "中控",
+    "name_en": "CenterConsole",
+    "system": "Interior_内饰系统",
+    "description": "中控台与中控屏",
+    "explode_direction": "+Z",
+    "explode_offset": [
+      0.0,
+      0.0,
+      0.22
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "ChargePort_充电口",
+    "name_cn": "充电口",
+    "name_en": "ChargePort",
+    "system": "DriveSystem_电驱系统",
+    "description": "充电口(位置为示意, 放在右后翼子板)",
+    "explode_direction": "-X -Y +Z",
+    "explode_offset": [
+      -0.3,
+      -0.35,
+      0.25
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": true
+  },
+  {
+    "id": "Cooling_Pipe_冷却管路",
+    "name_cn": "冷却管路",
+    "name_en": "Cooling_Pipe",
+    "system": "DriveSystem_电驱系统",
+    "description": "蓝色冷却管路: 电池包->前部/电机->电控",
+    "explode_direction": "+Z",
+    "explode_offset": [
+      0.0,
+      0.0,
+      0.22
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": true
+  },
+  {
+    "id": "Dashboard_仪表台",
+    "name_cn": "仪表台",
+    "name_en": "Dashboard",
+    "system": "Interior_内饰系统",
+    "description": "仪表台总成",
+    "explode_direction": "+X +Z",
+    "explode_offset": [
+      0.1,
+      0.0,
+      0.3
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "Door_FL_左前车门",
+    "name_cn": "左前车门",
+    "name_en": "Door_FL",
+    "system": "Body_车身系统",
+    "description": "左前车门, 铰链在前缘",
+    "explode_direction": "+Y +Z",
+    "explode_offset": [
+      0.0,
+      0.55,
+      0.25
+    ],
+    "motion_type": "rotate",
+    "motion_axis": "Z",
+    "max_value": "-75 deg",
+    "animation_clip": "door_open",
+    "schematic": false
+  },
+  {
+    "id": "Door_FR_右前车门",
+    "name_cn": "右前车门",
+    "name_en": "Door_FR",
+    "system": "Body_车身系统",
+    "description": "右前车门, 铰链在前缘",
+    "explode_direction": "-Y +Z",
+    "explode_offset": [
+      0.0,
+      -0.55,
+      0.25
+    ],
+    "motion_type": "rotate",
+    "motion_axis": "Z",
+    "max_value": "+75 deg",
+    "animation_clip": "door_open",
+    "schematic": false
+  },
+  {
+    "id": "Door_RL_左后车门",
+    "name_cn": "左后车门",
+    "name_en": "Door_RL",
+    "system": "Body_车身系统",
+    "description": "左后车门, 铰链在前缘",
+    "explode_direction": "+Y +Z",
+    "explode_offset": [
+      0.0,
+      0.55,
+      0.25
+    ],
+    "motion_type": "rotate",
+    "motion_axis": "Z",
+    "max_value": "-75 deg",
+    "animation_clip": "door_open",
+    "schematic": false
+  },
+  {
+    "id": "Door_RR_右后车门",
+    "name_cn": "右后车门",
+    "name_en": "Door_RR",
+    "system": "Body_车身系统",
+    "description": "右后车门, 铰链在前缘",
+    "explode_direction": "-Y +Z",
+    "explode_offset": [
+      0.0,
+      -0.55,
+      0.25
+    ],
+    "motion_type": "rotate",
+    "motion_axis": "Z",
+    "max_value": "+75 deg",
+    "animation_clip": "door_open",
+    "schematic": false
+  },
+  {
+    "id": "Fender_FL_左前翼子板",
+    "name_cn": "左前翼子板",
+    "name_en": "Fender_FL",
+    "system": "Body_车身系统",
+    "description": "左前翼子板(含轮拱)",
+    "explode_direction": "+X +Y +Z",
+    "explode_offset": [
+      0.1,
+      0.5,
+      0.3
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "Fender_FR_右前翼子板",
+    "name_cn": "右前翼子板",
+    "name_en": "Fender_FR",
+    "system": "Body_车身系统",
+    "description": "右前翼子板(含轮拱)",
+    "explode_direction": "+X -Y +Z",
+    "explode_offset": [
+      0.1,
+      -0.5,
+      0.3
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "Fender_RL_左后翼子板",
+    "name_cn": "左后翼子板",
+    "name_en": "Fender_RL",
+    "system": "Body_车身系统",
+    "description": "左后翼子板/后侧围(含轮拱)",
+    "explode_direction": "-X +Y +Z",
+    "explode_offset": [
+      -0.1,
+      0.5,
+      0.3
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "Fender_RR_右后翼子板",
+    "name_cn": "右后翼子板",
+    "name_en": "Fender_RR",
+    "system": "Body_车身系统",
+    "description": "右后翼子板/后侧围(含轮拱)",
+    "explode_direction": "-X -Y +Z",
+    "explode_offset": [
+      -0.1,
+      -0.5,
+      0.3
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "Floor_地板",
+    "name_cn": "地板",
+    "name_en": "Floor",
+    "system": "Chassis_底盘系统",
+    "description": "地板(半透明便于观察电池包), 含后部抬高地板",
+    "explode_direction": "+Z",
+    "explode_offset": [
+      0.0,
+      0.0,
+      0.12
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "Glass_FL_左前车窗",
+    "name_cn": "左前车窗",
+    "name_en": "Glass_FL",
+    "system": "Body_车身系统",
+    "description": "左前门玻璃, 随左前门运动",
+    "explode_direction": "+Z",
+    "explode_offset": [
+      0.0,
+      0.0,
+      0.12
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "Glass_FR_右前车窗",
+    "name_cn": "右前车窗",
+    "name_en": "Glass_FR",
+    "system": "Body_车身系统",
+    "description": "右前门玻璃, 随右前门运动",
+    "explode_direction": "+Z",
+    "explode_offset": [
+      0.0,
+      0.0,
+      0.12
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "Glass_RL_左后车窗",
+    "name_cn": "左后车窗",
+    "name_en": "Glass_RL",
+    "system": "Body_车身系统",
+    "description": "左后门玻璃, 随左后门运动",
+    "explode_direction": "+Z",
+    "explode_offset": [
+      0.0,
+      0.0,
+      0.12
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "Glass_RR_右后车窗",
+    "name_cn": "右后车窗",
+    "name_en": "Glass_RR",
+    "system": "Body_车身系统",
+    "description": "右后门玻璃, 随右后门运动",
+    "explode_direction": "+Z",
+    "explode_offset": [
+      0.0,
+      0.0,
+      0.12
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "HV_Harness_高压线束",
+    "name_cn": "高压线束",
+    "name_en": "HV_Harness",
+    "system": "DriveSystem_电驱系统",
+    "description": "橙色高压线束: 电池包->电控->电机, 另有充电口支路",
+    "explode_direction": "+Z",
+    "explode_offset": [
+      0.0,
+      0.0,
+      0.3
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": true
+  },
+  {
+    "id": "HalfShaft_L_左半轴",
+    "name_cn": "左半轴",
+    "name_en": "HalfShaft_L",
+    "system": "RearAxle_后轴系统",
+    "description": "驱动半轴, 外端随转向节, 内端接减速器输出法兰",
+    "explode_direction": "+Y",
+    "explode_offset": [
+      0.0,
+      0.18,
+      0.0
+    ],
+    "motion_type": "rotate+constraint",
+    "motion_axis": "Y",
+    "max_value": "720 deg",
+    "animation_clip": "motor_rotate",
+    "schematic": false
+  },
+  {
+    "id": "HalfShaft_R_右半轴",
+    "name_cn": "右半轴",
+    "name_en": "HalfShaft_R",
+    "system": "RearAxle_后轴系统",
+    "description": "驱动半轴, 外端随转向节, 内端接减速器输出法兰",
+    "explode_direction": "-Y",
+    "explode_offset": [
+      0.0,
+      -0.18,
+      0.0
+    ],
+    "motion_type": "rotate+constraint",
+    "motion_axis": "Y",
+    "max_value": "720 deg",
+    "animation_clip": "motor_rotate",
+    "schematic": false
+  },
+  {
+    "id": "Hood_引擎盖",
+    "name_cn": "引擎盖",
+    "name_en": "Hood",
+    "system": "Body_车身系统",
+    "description": "前舱盖, 铰链在风挡下沿",
+    "explode_direction": "+X +Z",
+    "explode_offset": [
+      0.25,
+      0.0,
+      0.6
+    ],
+    "motion_type": "rotate",
+    "motion_axis": "Y",
+    "max_value": "-50 deg",
+    "animation_clip": "hood_open",
+    "schematic": false
+  },
+  {
+    "id": "Knuckle_FL_左前转向节",
+    "name_cn": "左前转向节",
+    "name_en": "Knuckle_FL",
+    "system": "FrontAxle_前轴系统",
+    "description": "麦弗逊转向节, 原点在轮心(转向主销近似轴)",
+    "explode_direction": "+X -Z",
+    "explode_offset": [
+      0.45,
+      0.0,
+      -0.2
+    ],
+    "motion_type": "rotate+translate",
+    "motion_axis": "Z / +Z",
+    "max_value": "±30 deg / 50 mm",
+    "animation_clip": "steer, suspension_compress",
+    "schematic": false
+  },
+  {
+    "id": "Knuckle_FR_右前转向节",
+    "name_cn": "右前转向节",
+    "name_en": "Knuckle_FR",
+    "system": "FrontAxle_前轴系统",
+    "description": "麦弗逊转向节, 原点在轮心(转向主销近似轴)",
+    "explode_direction": "+X -Z",
+    "explode_offset": [
+      0.45,
+      0.0,
+      -0.2
+    ],
+    "motion_type": "rotate+translate",
+    "motion_axis": "Z / +Z",
+    "max_value": "±30 deg / 50 mm",
+    "animation_clip": "steer, suspension_compress",
+    "schematic": false
+  },
+  {
+    "id": "LowerArm_FL_左前下摆臂",
+    "name_cn": "左前下摆臂",
+    "name_en": "LowerArm_FL",
+    "system": "FrontAxle_前轴系统",
+    "description": "A 型下摆臂, 原点在内侧铰接点, 绕 X 轴摆动",
+    "explode_direction": "+X -Y -Z",
+    "explode_offset": [
+      0.45,
+      -0.12,
+      -0.28
+    ],
+    "motion_type": "rotate",
+    "motion_axis": "X",
+    "max_value": "~11 deg",
+    "animation_clip": "suspension_compress",
+    "schematic": false
+  },
+  {
+    "id": "LowerArm_FR_右前下摆臂",
+    "name_cn": "右前下摆臂",
+    "name_en": "LowerArm_FR",
+    "system": "FrontAxle_前轴系统",
+    "description": "A 型下摆臂, 原点在内侧铰接点, 绕 X 轴摆动",
+    "explode_direction": "+X +Y -Z",
+    "explode_offset": [
+      0.45,
+      0.12,
+      -0.28
+    ],
+    "motion_type": "rotate",
+    "motion_axis": "X",
+    "max_value": "~11 deg",
+    "animation_clip": "suspension_compress",
+    "schematic": false
+  },
+  {
+    "id": "Mirror_L_左后视镜",
+    "name_cn": "左后视镜",
+    "name_en": "Mirror_L",
+    "system": "Body_车身系统",
+    "description": "左外后视镜, 装在左前门",
+    "explode_direction": "+Y +Z",
+    "explode_offset": [
+      0.0,
+      0.1,
+      0.06
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "Mirror_R_右后视镜",
+    "name_cn": "右后视镜",
+    "name_en": "Mirror_R",
+    "system": "Body_车身系统",
+    "description": "右外后视镜, 装在右前门",
+    "explode_direction": "-Y +Z",
+    "explode_offset": [
+      0.0,
+      -0.1,
+      0.06
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "Module_01_电池模组01",
+    "name_cn": "电池模组01",
+    "name_en": "Module_01",
+    "system": "BatterySystem_电池系统",
+    "description": "电池模组 (2排x6, 按俯视图排列)",
+    "explode_direction": "-Z",
+    "explode_offset": [
+      0.0,
+      0.0,
+      -0.32
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "Module_02_电池模组02",
+    "name_cn": "电池模组02",
+    "name_en": "Module_02",
+    "system": "BatterySystem_电池系统",
+    "description": "电池模组 (2排x6, 按俯视图排列)",
+    "explode_direction": "-Z",
+    "explode_offset": [
+      0.0,
+      0.0,
+      -0.32
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "Module_03_电池模组03",
+    "name_cn": "电池模组03",
+    "name_en": "Module_03",
+    "system": "BatterySystem_电池系统",
+    "description": "电池模组 (2排x6, 按俯视图排列)",
+    "explode_direction": "-Z",
+    "explode_offset": [
+      0.0,
+      0.0,
+      -0.32
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "Module_04_电池模组04",
+    "name_cn": "电池模组04",
+    "name_en": "Module_04",
+    "system": "BatterySystem_电池系统",
+    "description": "电池模组 (2排x6, 按俯视图排列)",
+    "explode_direction": "-Z",
+    "explode_offset": [
+      0.0,
+      0.0,
+      -0.32
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "Module_05_电池模组05",
+    "name_cn": "电池模组05",
+    "name_en": "Module_05",
+    "system": "BatterySystem_电池系统",
+    "description": "电池模组 (2排x6, 按俯视图排列)",
+    "explode_direction": "-Z",
+    "explode_offset": [
+      0.0,
+      0.0,
+      -0.32
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "Module_06_电池模组06",
+    "name_cn": "电池模组06",
+    "name_en": "Module_06",
+    "system": "BatterySystem_电池系统",
+    "description": "电池模组 (2排x6, 按俯视图排列)",
+    "explode_direction": "-Z",
+    "explode_offset": [
+      0.0,
+      0.0,
+      -0.32
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "Module_07_电池模组07",
+    "name_cn": "电池模组07",
+    "name_en": "Module_07",
+    "system": "BatterySystem_电池系统",
+    "description": "电池模组 (2排x6, 按俯视图排列)",
+    "explode_direction": "-Z",
+    "explode_offset": [
+      0.0,
+      0.0,
+      -0.32
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "Module_08_电池模组08",
+    "name_cn": "电池模组08",
+    "name_en": "Module_08",
+    "system": "BatterySystem_电池系统",
+    "description": "电池模组 (2排x6, 按俯视图排列)",
+    "explode_direction": "-Z",
+    "explode_offset": [
+      0.0,
+      0.0,
+      -0.32
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "Module_09_电池模组09",
+    "name_cn": "电池模组09",
+    "name_en": "Module_09",
+    "system": "BatterySystem_电池系统",
+    "description": "电池模组 (2排x6, 按俯视图排列)",
+    "explode_direction": "-Z",
+    "explode_offset": [
+      0.0,
+      0.0,
+      -0.32
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "Module_10_电池模组10",
+    "name_cn": "电池模组10",
+    "name_en": "Module_10",
+    "system": "BatterySystem_电池系统",
+    "description": "电池模组 (2排x6, 按俯视图排列)",
+    "explode_direction": "-Z",
+    "explode_offset": [
+      0.0,
+      0.0,
+      -0.32
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "Module_11_电池模组11",
+    "name_cn": "电池模组11",
+    "name_en": "Module_11",
+    "system": "BatterySystem_电池系统",
+    "description": "电池模组 (2排x6, 按俯视图排列)",
+    "explode_direction": "-Z",
+    "explode_offset": [
+      0.0,
+      0.0,
+      -0.32
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "Module_12_电池模组12",
+    "name_cn": "电池模组12",
+    "name_en": "Module_12",
+    "system": "BatterySystem_电池系统",
+    "description": "电池模组 (2排x6, 按俯视图排列)",
+    "explode_direction": "-Z",
+    "explode_offset": [
+      0.0,
+      0.0,
+      -0.32
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "MotorController_电机控制器",
+    "name_cn": "电机控制器",
+    "name_en": "MotorController",
+    "system": "DriveSystem_电驱系统",
+    "description": "电机控制器/逆变器, 紧邻电机与减速器",
+    "explode_direction": "-X -Y +Z",
+    "explode_offset": [
+      -0.85,
+      -0.3,
+      0.35
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": true
+  },
+  {
+    "id": "MotorRotor_电机转子",
+    "name_cn": "电机转子",
+    "name_en": "MotorRotor",
+    "system": "DriveSystem_电驱系统",
+    "description": "电机转子与电机轴, 原点在电机轴心",
+    "explode_direction": "+Y",
+    "explode_offset": [
+      0.0,
+      0.35,
+      0.0
+    ],
+    "motion_type": "rotate",
+    "motion_axis": "Y",
+    "max_value": "720 deg",
+    "animation_clip": "motor_rotate",
+    "schematic": false
+  },
+  {
+    "id": "Motor_后置驱动电机",
+    "name_cn": "后置驱动电机",
+    "name_en": "Motor",
+    "system": "DriveSystem_电驱系统",
+    "description": "后置永磁同步电机壳体(定子), 位于后轴上方, 左端开口可见转子",
+    "explode_direction": "-X +Y +Z",
+    "explode_offset": [
+      -0.75,
+      0.25,
+      0.1
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": true
+  },
+  {
+    "id": "QuarterGlass_L_左后侧窗",
+    "name_cn": "左后侧窗",
+    "name_en": "QuarterGlass_L",
+    "system": "Body_车身系统",
+    "description": "左后三角窗(固定)",
+    "explode_direction": "+Z",
+    "explode_offset": [
+      0.0,
+      0.0,
+      0.1
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "QuarterGlass_R_右后侧窗",
+    "name_cn": "右后侧窗",
+    "name_en": "QuarterGlass_R",
+    "system": "Body_车身系统",
+    "description": "右后三角窗(固定)",
+    "explode_direction": "+Z",
+    "explode_offset": [
+      0.0,
+      0.0,
+      0.1
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "RearDamperBody_L_左后减震器",
+    "name_cn": "左后减震器",
+    "name_en": "RearDamperBody_L",
+    "system": "RearAxle_后轴系统",
+    "description": "后减震器缸筒(下端接转向节)",
+    "explode_direction": "+Z",
+    "explode_offset": [
+      0.0,
+      0.0,
+      0.1
+    ],
+    "motion_type": "constraint",
+    "motion_axis": "Y->上支点",
+    "max_value": "伸缩 50 mm",
+    "animation_clip": "suspension_compress",
+    "schematic": false
+  },
+  {
+    "id": "RearDamperBody_R_右后减震器",
+    "name_cn": "右后减震器",
+    "name_en": "RearDamperBody_R",
+    "system": "RearAxle_后轴系统",
+    "description": "后减震器缸筒(下端接转向节)",
+    "explode_direction": "+Z",
+    "explode_offset": [
+      0.0,
+      0.0,
+      0.1
+    ],
+    "motion_type": "constraint",
+    "motion_axis": "Y->上支点",
+    "max_value": "伸缩 50 mm",
+    "animation_clip": "suspension_compress",
+    "schematic": false
+  },
+  {
+    "id": "RearDamperRod_L_左后减震杆",
+    "name_cn": "左后减震杆",
+    "name_en": "RearDamperRod_L",
+    "system": "RearAxle_后轴系统",
+    "description": "后减震器活塞杆(上端接车身)",
+    "explode_direction": "-X",
+    "explode_offset": [
+      -0.45,
+      0.0,
+      0.0
+    ],
+    "motion_type": "constraint",
+    "motion_axis": "Y->转向节",
+    "max_value": "伸缩 50 mm",
+    "animation_clip": "suspension_compress",
+    "schematic": false
+  },
+  {
+    "id": "RearDamperRod_R_右后减震杆",
+    "name_cn": "右后减震杆",
+    "name_en": "RearDamperRod_R",
+    "system": "RearAxle_后轴系统",
+    "description": "后减震器活塞杆(上端接车身)",
+    "explode_direction": "-X",
+    "explode_offset": [
+      -0.45,
+      0.0,
+      0.0
+    ],
+    "motion_type": "constraint",
+    "motion_axis": "Y->转向节",
+    "max_value": "伸缩 50 mm",
+    "animation_clip": "suspension_compress",
+    "schematic": false
+  },
+  {
+    "id": "RearGlass_后挡风玻璃",
+    "name_cn": "后挡风玻璃",
+    "name_en": "RearGlass",
+    "system": "Body_车身系统",
+    "description": "尾门玻璃, 随尾门运动",
+    "explode_direction": "+Z",
+    "explode_offset": [
+      0.0,
+      0.0,
+      0.12
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "RearKnuckle_L_左后转向节",
+    "name_cn": "左后转向节",
+    "name_en": "RearKnuckle_L",
+    "system": "RearAxle_后轴系统",
+    "description": "后轮转向节(轮毂座), 原点在轮心",
+    "explode_direction": "-X -Z",
+    "explode_offset": [
+      -0.45,
+      0.0,
+      -0.2
+    ],
+    "motion_type": "translate",
+    "motion_axis": "+Z",
+    "max_value": "50 mm",
+    "animation_clip": "suspension_compress",
+    "schematic": false
+  },
+  {
+    "id": "RearKnuckle_R_右后转向节",
+    "name_cn": "右后转向节",
+    "name_en": "RearKnuckle_R",
+    "system": "RearAxle_后轴系统",
+    "description": "后轮转向节(轮毂座), 原点在轮心",
+    "explode_direction": "-X -Z",
+    "explode_offset": [
+      -0.45,
+      0.0,
+      -0.2
+    ],
+    "motion_type": "translate",
+    "motion_axis": "+Z",
+    "max_value": "50 mm",
+    "animation_clip": "suspension_compress",
+    "schematic": false
+  },
+  {
+    "id": "RearLowerLink_L_左后下连杆",
+    "name_cn": "左后下连杆",
+    "name_en": "RearLowerLink_L",
+    "system": "RearAxle_后轴系统",
+    "description": "后多连杆下连杆, 原点在内侧铰接点",
+    "explode_direction": "-X -Y -Z",
+    "explode_offset": [
+      -0.45,
+      -0.12,
+      -0.26
+    ],
+    "motion_type": "constraint",
+    "motion_axis": "Y->转向节",
+    "max_value": "随行程摆动",
+    "animation_clip": "suspension_compress",
+    "schematic": false
+  },
+  {
+    "id": "RearLowerLink_R_右后下连杆",
+    "name_cn": "右后下连杆",
+    "name_en": "RearLowerLink_R",
+    "system": "RearAxle_后轴系统",
+    "description": "后多连杆下连杆, 原点在内侧铰接点",
+    "explode_direction": "-X +Y -Z",
+    "explode_offset": [
+      -0.45,
+      0.12,
+      -0.26
+    ],
+    "motion_type": "constraint",
+    "motion_axis": "Y->转向节",
+    "max_value": "随行程摆动",
+    "animation_clip": "suspension_compress",
+    "schematic": false
+  },
+  {
+    "id": "RearSpring_L_左后弹簧",
+    "name_cn": "左后弹簧",
+    "name_en": "RearSpring_L",
+    "system": "RearAxle_后轴系统",
+    "description": "后螺旋弹簧, Stretch To 约束随行程压缩",
+    "explode_direction": "-X +Z",
+    "explode_offset": [
+      -0.45,
+      0.0,
+      0.1
+    ],
+    "motion_type": "stretch",
+    "motion_axis": "Y",
+    "max_value": "压缩约 20%",
+    "animation_clip": "suspension_compress",
+    "schematic": false
+  },
+  {
+    "id": "RearSpring_R_右后弹簧",
+    "name_cn": "右后弹簧",
+    "name_en": "RearSpring_R",
+    "system": "RearAxle_后轴系统",
+    "description": "后螺旋弹簧, Stretch To 约束随行程压缩",
+    "explode_direction": "-X +Z",
+    "explode_offset": [
+      -0.45,
+      0.0,
+      0.1
+    ],
+    "motion_type": "stretch",
+    "motion_axis": "Y",
+    "max_value": "压缩约 20%",
+    "animation_clip": "suspension_compress",
+    "schematic": false
+  },
+  {
+    "id": "RearToeLink_L_左后束角连杆",
+    "name_cn": "左后束角连杆",
+    "name_en": "RearToeLink_L",
+    "system": "RearAxle_后轴系统",
+    "description": "后束角控制连杆",
+    "explode_direction": "-X -Y -Z",
+    "explode_offset": [
+      -0.45,
+      -0.12,
+      -0.2
+    ],
+    "motion_type": "constraint",
+    "motion_axis": "Y->转向节",
+    "max_value": "随行程摆动",
+    "animation_clip": "suspension_compress",
+    "schematic": false
+  },
+  {
+    "id": "RearToeLink_R_右后束角连杆",
+    "name_cn": "右后束角连杆",
+    "name_en": "RearToeLink_R",
+    "system": "RearAxle_后轴系统",
+    "description": "后束角控制连杆",
+    "explode_direction": "-X +Y -Z",
+    "explode_offset": [
+      -0.45,
+      0.12,
+      -0.2
+    ],
+    "motion_type": "constraint",
+    "motion_axis": "Y->转向节",
+    "max_value": "随行程摆动",
+    "animation_clip": "suspension_compress",
+    "schematic": false
+  },
+  {
+    "id": "RearTrailingArm_L_左后纵臂",
+    "name_cn": "左后纵臂",
+    "name_en": "RearTrailingArm_L",
+    "system": "RearAxle_后轴系统",
+    "description": "后纵臂, 前端铰接车身, 后端接转向节",
+    "explode_direction": "-X -Y -Z",
+    "explode_offset": [
+      -0.35,
+      -0.1,
+      -0.2
+    ],
+    "motion_type": "constraint",
+    "motion_axis": "Y->转向节",
+    "max_value": "随行程摆动",
+    "animation_clip": "suspension_compress",
+    "schematic": false
+  },
+  {
+    "id": "RearTrailingArm_R_右后纵臂",
+    "name_cn": "右后纵臂",
+    "name_en": "RearTrailingArm_R",
+    "system": "RearAxle_后轴系统",
+    "description": "后纵臂, 前端铰接车身, 后端接转向节",
+    "explode_direction": "-X +Y -Z",
+    "explode_offset": [
+      -0.35,
+      0.1,
+      -0.2
+    ],
+    "motion_type": "constraint",
+    "motion_axis": "Y->转向节",
+    "max_value": "随行程摆动",
+    "animation_clip": "suspension_compress",
+    "schematic": false
+  },
+  {
+    "id": "RearUpperLink_L_左后上连杆",
+    "name_cn": "左后上连杆",
+    "name_en": "RearUpperLink_L",
+    "system": "RearAxle_后轴系统",
+    "description": "后多连杆上连杆, 原点在内侧铰接点",
+    "explode_direction": "-X -Y -Z",
+    "explode_offset": [
+      -0.45,
+      -0.12,
+      -0.1
+    ],
+    "motion_type": "constraint",
+    "motion_axis": "Y->转向节",
+    "max_value": "随行程摆动",
+    "animation_clip": "suspension_compress",
+    "schematic": false
+  },
+  {
+    "id": "RearUpperLink_R_右后上连杆",
+    "name_cn": "右后上连杆",
+    "name_en": "RearUpperLink_R",
+    "system": "RearAxle_后轴系统",
+    "description": "后多连杆上连杆, 原点在内侧铰接点",
+    "explode_direction": "-X +Y -Z",
+    "explode_offset": [
+      -0.45,
+      0.12,
+      -0.1
+    ],
+    "motion_type": "constraint",
+    "motion_axis": "Y->转向节",
+    "max_value": "随行程摆动",
+    "animation_clip": "suspension_compress",
+    "schematic": false
+  },
+  {
+    "id": "Reducer_减速器",
+    "name_cn": "减速器",
+    "name_en": "Reducer",
+    "system": "DriveSystem_电驱系统",
+    "description": "减速器(含差速器与输出法兰), 与电机同轴布置",
+    "explode_direction": "-X -Y +Z",
+    "explode_offset": [
+      -0.75,
+      -0.15,
+      0.1
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": true
+  },
+  {
+    "id": "Roof_车顶",
+    "name_cn": "车顶",
+    "name_en": "Roof",
+    "system": "Body_车身系统",
+    "description": "车顶(全景玻璃顶, 便于观察座舱)",
+    "explode_direction": "+Z",
+    "explode_offset": [
+      0.0,
+      0.0,
+      0.95
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "Seat_FL_左前座椅",
+    "name_cn": "左前座椅",
+    "name_en": "Seat_FL",
+    "system": "Interior_内饰系统",
+    "description": "驾驶座椅, 原点在安装面",
+    "explode_direction": "+Z",
+    "explode_offset": [
+      0.0,
+      0.0,
+      0.28
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "Seat_FR_右前座椅",
+    "name_cn": "右前座椅",
+    "name_en": "Seat_FR",
+    "system": "Interior_内饰系统",
+    "description": "副驾座椅, 原点在安装面",
+    "explode_direction": "+Z",
+    "explode_offset": [
+      0.0,
+      0.0,
+      0.28
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "Seat_Rear_后排座椅",
+    "name_cn": "后排座椅",
+    "name_en": "Seat_Rear",
+    "system": "Interior_内饰系统",
+    "description": "后排座椅, 原点在安装面",
+    "explode_direction": "+Z",
+    "explode_offset": [
+      0.0,
+      0.0,
+      0.28
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "Spring_FL_左前弹簧",
+    "name_cn": "左前弹簧",
+    "name_en": "Spring_FL",
+    "system": "FrontAxle_前轴系统",
+    "description": "螺旋弹簧, Stretch To 约束随行程压缩",
+    "explode_direction": "+X +Z",
+    "explode_offset": [
+      0.45,
+      0.0,
+      0.12
+    ],
+    "motion_type": "stretch",
+    "motion_axis": "Y",
+    "max_value": "压缩约 14%",
+    "animation_clip": "suspension_compress",
+    "schematic": false
+  },
+  {
+    "id": "Spring_FR_右前弹簧",
+    "name_cn": "右前弹簧",
+    "name_en": "Spring_FR",
+    "system": "FrontAxle_前轴系统",
+    "description": "螺旋弹簧, Stretch To 约束随行程压缩",
+    "explode_direction": "+X +Z",
+    "explode_offset": [
+      0.45,
+      0.0,
+      0.12
+    ],
+    "motion_type": "stretch",
+    "motion_axis": "Y",
+    "max_value": "压缩约 14%",
+    "animation_clip": "suspension_compress",
+    "schematic": false
+  },
+  {
+    "id": "SteeringColumn_转向柱",
+    "name_cn": "转向柱",
+    "name_en": "SteeringColumn",
+    "system": "Interior_内饰系统",
+    "description": "转向柱+中间轴, 下端接转向机",
+    "explode_direction": "+Z",
+    "explode_offset": [
+      0.0,
+      0.0,
+      0.3
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "SteeringRack_转向机",
+    "name_cn": "转向机",
+    "name_en": "SteeringRack",
+    "system": "FrontAxle_前轴系统",
+    "description": "转向机(齿轮齿条), 位于前副车架, 通过转向拉杆连接转向节",
+    "explode_direction": "+X -Z",
+    "explode_offset": [
+      0.45,
+      0.0,
+      -0.32
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "steer",
+    "schematic": false
+  },
+  {
+    "id": "SteeringWheel_方向盘",
+    "name_cn": "方向盘",
+    "name_en": "SteeringWheel",
+    "system": "Interior_内饰系统",
+    "description": "方向盘, 绕转向柱轴线旋转",
+    "explode_direction": "-Y",
+    "explode_offset": [
+      0.0,
+      -0.1,
+      0.0
+    ],
+    "motion_type": "rotate",
+    "motion_axis": "Y(本地)",
+    "max_value": "±210 deg",
+    "animation_clip": "steer",
+    "schematic": false
+  },
+  {
+    "id": "StrutBody_FL_左前减震器",
+    "name_cn": "左前减震器",
+    "name_en": "StrutBody_FL",
+    "system": "FrontAxle_前轴系统",
+    "description": "麦弗逊减震器缸筒(下端接转向节), 约束指向塔顶",
+    "explode_direction": "+Z",
+    "explode_offset": [
+      0.0,
+      0.0,
+      0.1
+    ],
+    "motion_type": "constraint",
+    "motion_axis": "Y->塔顶",
+    "max_value": "伸缩 50 mm",
+    "animation_clip": "suspension_compress",
+    "schematic": false
+  },
+  {
+    "id": "StrutBody_FR_右前减震器",
+    "name_cn": "右前减震器",
+    "name_en": "StrutBody_FR",
+    "system": "FrontAxle_前轴系统",
+    "description": "麦弗逊减震器缸筒(下端接转向节), 约束指向塔顶",
+    "explode_direction": "+Z",
+    "explode_offset": [
+      0.0,
+      0.0,
+      0.1
+    ],
+    "motion_type": "constraint",
+    "motion_axis": "Y->塔顶",
+    "max_value": "伸缩 50 mm",
+    "animation_clip": "suspension_compress",
+    "schematic": false
+  },
+  {
+    "id": "StrutRod_FL_左前减震杆",
+    "name_cn": "左前减震杆",
+    "name_en": "StrutRod_FL",
+    "system": "FrontAxle_前轴系统",
+    "description": "减震器活塞杆(上端接车身塔顶), 约束指向转向节",
+    "explode_direction": "+X +Z",
+    "explode_offset": [
+      0.45,
+      0.0,
+      0.02
+    ],
+    "motion_type": "constraint",
+    "motion_axis": "Y->转向节",
+    "max_value": "伸缩 50 mm",
+    "animation_clip": "suspension_compress",
+    "schematic": false
+  },
+  {
+    "id": "StrutRod_FR_右前减震杆",
+    "name_cn": "右前减震杆",
+    "name_en": "StrutRod_FR",
+    "system": "FrontAxle_前轴系统",
+    "description": "减震器活塞杆(上端接车身塔顶), 约束指向转向节",
+    "explode_direction": "+X +Z",
+    "explode_offset": [
+      0.45,
+      0.0,
+      0.02
+    ],
+    "motion_type": "constraint",
+    "motion_axis": "Y->转向节",
+    "max_value": "伸缩 50 mm",
+    "animation_clip": "suspension_compress",
+    "schematic": false
+  },
+  {
+    "id": "Subframe_Front_前副车架",
+    "name_cn": "前副车架",
+    "name_en": "Subframe_Front",
+    "system": "Chassis_底盘系统",
+    "description": "前副车架, 承载前悬架/转向机/前电驱",
+    "explode_direction": "+X -Z",
+    "explode_offset": [
+      0.45,
+      0.0,
+      -0.2
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "Subframe_Rear_后副车架",
+    "name_cn": "后副车架",
+    "name_en": "Subframe_Rear",
+    "system": "Chassis_底盘系统",
+    "description": "后副车架, 承载后多连杆悬架与后电驱",
+    "explode_direction": "-X -Z",
+    "explode_offset": [
+      -0.45,
+      0.0,
+      -0.2
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  },
+  {
+    "id": "Tailgate_尾门",
+    "name_cn": "尾门",
+    "name_en": "Tailgate",
+    "system": "Body_车身系统",
+    "description": "掀背尾门, 铰链在车顶后缘",
+    "explode_direction": "-X +Z",
+    "explode_offset": [
+      -0.45,
+      0.0,
+      0.55
+    ],
+    "motion_type": "rotate",
+    "motion_axis": "Y",
+    "max_value": "+70 deg",
+    "animation_clip": "tailgate_open",
+    "schematic": false
+  },
+  {
+    "id": "TieRod_FL_左前转向拉杆",
+    "name_cn": "左前转向拉杆",
+    "name_en": "TieRod_FL",
+    "system": "FrontAxle_前轴系统",
+    "description": "转向拉杆, 内端接转向机, 外端接转向节臂",
+    "explode_direction": "+X -Y -Z",
+    "explode_offset": [
+      0.45,
+      -0.1,
+      -0.2
+    ],
+    "motion_type": "constraint",
+    "motion_axis": "Y->转向节",
+    "max_value": "随转向联动",
+    "animation_clip": "steer",
+    "schematic": false
+  },
+  {
+    "id": "TieRod_FR_右前转向拉杆",
+    "name_cn": "右前转向拉杆",
+    "name_en": "TieRod_FR",
+    "system": "FrontAxle_前轴系统",
+    "description": "转向拉杆, 内端接转向机, 外端接转向节臂",
+    "explode_direction": "+X +Y -Z",
+    "explode_offset": [
+      0.45,
+      0.1,
+      -0.2
+    ],
+    "motion_type": "constraint",
+    "motion_axis": "Y->转向节",
+    "max_value": "随转向联动",
+    "animation_clip": "steer",
+    "schematic": false
+  },
+  {
+    "id": "Wheel_FL_左前车轮",
+    "name_cn": "左前车轮",
+    "name_en": "Wheel_FL",
+    "system": "FrontAxle_前轴系统",
+    "description": "车轮(轮胎+轮辋), 原点在轮心, 绕 Y 轴旋转",
+    "explode_direction": "+Y",
+    "explode_offset": [
+      0.0,
+      0.5,
+      0.0
+    ],
+    "motion_type": "rotate",
+    "motion_axis": "Y",
+    "max_value": "360 deg",
+    "animation_clip": "wheel_rotate",
+    "schematic": false
+  },
+  {
+    "id": "Wheel_FR_右前车轮",
+    "name_cn": "右前车轮",
+    "name_en": "Wheel_FR",
+    "system": "FrontAxle_前轴系统",
+    "description": "车轮(轮胎+轮辋), 原点在轮心, 绕 Y 轴旋转",
+    "explode_direction": "-Y",
+    "explode_offset": [
+      0.0,
+      -0.5,
+      0.0
+    ],
+    "motion_type": "rotate",
+    "motion_axis": "Y",
+    "max_value": "360 deg",
+    "animation_clip": "wheel_rotate",
+    "schematic": false
+  },
+  {
+    "id": "Wheel_RL_左后车轮",
+    "name_cn": "左后车轮",
+    "name_en": "Wheel_RL",
+    "system": "RearAxle_后轴系统",
+    "description": "后车轮(驱动轮), 原点在轮心, 绕 Y 轴旋转",
+    "explode_direction": "+Y",
+    "explode_offset": [
+      0.0,
+      0.5,
+      0.0
+    ],
+    "motion_type": "rotate",
+    "motion_axis": "Y",
+    "max_value": "360 deg",
+    "animation_clip": "wheel_rotate",
+    "schematic": false
+  },
+  {
+    "id": "Wheel_RR_右后车轮",
+    "name_cn": "右后车轮",
+    "name_en": "Wheel_RR",
+    "system": "RearAxle_后轴系统",
+    "description": "后车轮(驱动轮), 原点在轮心, 绕 Y 轴旋转",
+    "explode_direction": "-Y",
+    "explode_offset": [
+      0.0,
+      -0.5,
+      0.0
+    ],
+    "motion_type": "rotate",
+    "motion_axis": "Y",
+    "max_value": "360 deg",
+    "animation_clip": "wheel_rotate",
+    "schematic": false
+  },
+  {
+    "id": "Windshield_前挡风玻璃",
+    "name_cn": "前挡风玻璃",
+    "name_en": "Windshield",
+    "system": "Body_车身系统",
+    "description": "前风挡玻璃",
+    "explode_direction": "+X +Z",
+    "explode_offset": [
+      0.3,
+      0.0,
+      0.78
+    ],
+    "motion_type": "static",
+    "motion_axis": "-",
+    "max_value": "-",
+    "animation_clip": "-",
+    "schematic": false
+  }
+]
